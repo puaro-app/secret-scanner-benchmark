@@ -1,0 +1,153 @@
+{
+  "benchmark": "Puaro Secret Scanner Benchmark",
+  "recordedAt": "2026-04-08",
+  "publisher": {
+    "name": "Puaro Security Inc.",
+    "author": "Puaro Engineering",
+    "location": "Tel Aviv, Israel",
+    "website": "https://puaro.io",
+    "canonicalReportUrl": "https://puaro.io/blog/secret-scanner-benchmark-report-real-numbers",
+    "methodologyUrl": "https://puaro.io/methodology"
+  },
+  "license": "CC-BY-4.0",
+  "corpusSummary": {
+    "repositoryCount": 8,
+    "approximateLinesOfCode": 2200000,
+    "totalsByScanner": {
+      "gitleaks": 9793,
+      "trufflehog": 2540,
+      "gitguardian": 2425,
+      "puaro": 2236
+    },
+    "notes": "Counts reflect total alerts emitted across the April 2026 8 repository test suite. On openssl, Puaro emitted 99.8% fewer alerts than Gitleaks (15 vs 8,449), measuring alert volume reduction on that corpus rather than recall."
+  },
+  "repositories": [
+    {
+      "name": "openssl",
+      "corpusForkUrl": "https://github.com/puaro-app/openssl",
+      "alerts": {
+        "gitleaks": 8449,
+        "trufflehog": 349,
+        "gitguardian": 675,
+        "puaro": 15
+      },
+      "puaroSeverity": {
+        "critical": 2,
+        "high": 3,
+        "mediumOrLow": 10
+      }
+    },
+    {
+      "name": "trufflehog",
+      "corpusForkUrl": "https://github.com/puaro-app/trufflehog",
+      "alerts": {
+        "gitleaks": 1211,
+        "trufflehog": 1793,
+        "gitguardian": 1216,
+        "puaro": 1619
+      },
+      "puaroSeverity": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 1619
+      }
+    },
+    {
+      "name": "gitleaks",
+      "corpusForkUrl": "https://github.com/puaro-app/gitleaks",
+      "alerts": {
+        "gitleaks": 2,
+        "trufflehog": 181,
+        "gitguardian": 320,
+        "puaro": 413
+      },
+      "puaroSeverity": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 413
+      }
+    },
+    {
+      "name": "bitcoin",
+      "corpusForkUrl": "https://github.com/puaro-app/bitcoin",
+      "alerts": {
+        "gitleaks": 28,
+        "trufflehog": 0,
+        "gitguardian": 15,
+        "puaro": 90
+      },
+      "puaroSeverity": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 90
+      }
+    },
+    {
+      "name": "juice-shop",
+      "corpusForkUrl": "https://github.com/puaro-app/juice-shop",
+      "alerts": {
+        "gitleaks": 49,
+        "trufflehog": 3,
+        "gitguardian": 131,
+        "puaro": 51
+      },
+      "puaroSeverity": {
+        "critical": 0,
+        "high": 1,
+        "medium": 0,
+        "low": 50
+      }
+    },
+    {
+      "name": "wrongsecrets",
+      "corpusForkUrl": "https://github.com/puaro-app/wrongsecrets",
+      "alerts": {
+        "gitleaks": 38,
+        "trufflehog": 19,
+        "gitguardian": 40,
+        "puaro": 40
+      },
+      "puaroSeverity": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 40
+      }
+    },
+    {
+      "name": "AgentDefense",
+      "corpusForkUrl": null,
+      "alerts": {
+        "gitleaks": 14,
+        "trufflehog": 1,
+        "gitguardian": 12,
+        "puaro": 7
+      },
+      "puaroSeverity": {
+        "critical": 0,
+        "high": 4,
+        "medium": 2,
+        "low": 1
+      }
+    },
+    {
+      "name": "BenchmarkJava",
+      "corpusForkUrl": "https://github.com/puaro-app/BenchmarkJava",
+      "alerts": {
+        "gitleaks": 2,
+        "trufflehog": 194,
+        "gitguardian": 16,
+        "puaro": 1
+      },
+      "puaroSeverity": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      }
+    }
+  ]
+}

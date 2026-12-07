@@ -1,0 +1,10 @@
+repository,corpus_fork_url,gitleaks_alerts,trufflehog_alerts,gitguardian_alerts,puaro_alerts,puaro_critical,puaro_high,puaro_notes
+openssl,https://github.com/puaro-app/openssl,8449,349,675,15,2,3,2 critical and 3 high private keys in fuzzing suite; 10 medium or low
+trufflehog,https://github.com/puaro-app/trufflehog,1211,1793,1216,1619,0,0,All rated low (scanner test fixtures)
+gitleaks,https://github.com/puaro-app/gitleaks,2,181,320,413,0,0,All rated low (rule test cases)
+bitcoin,https://github.com/puaro-app/bitcoin,28,0,15,90,0,0,All rated low (deterministic test keys)
+juice-shop,https://github.com/puaro-app/juice-shop,49,3,131,51,0,1,1 high and 50 low
+wrongsecrets,https://github.com/puaro-app/wrongsecrets,38,19,40,40,0,0,All rated low (identified as OWASP training material)
+AgentDefense,,14,1,12,7,0,4,4 high and 2 medium and 1 low
+BenchmarkJava,https://github.com/puaro-app/BenchmarkJava,2,194,16,1,0,0,1 low
+TOTAL,,9793,2540,2425,2236,2,8,April 2026 benchmark across 8 repositories (~2.2M lines)
